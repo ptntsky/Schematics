@@ -1,0 +1,5 @@
+sudo systemctl status i2pd //дивимося статус чи біжить i2p
+http://127.0.0.1:7070
+Переконатися, що статус мережі OK або Firewalled, але кількість роутерів (Routers) велика.
+/join #exam-chat
+  
